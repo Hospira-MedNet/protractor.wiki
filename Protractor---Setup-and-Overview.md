@@ -19,10 +19,9 @@ Install
 2.npm install -g protractor
 3.webdriver-manager update
 
-Setup a conf.js file
+Sample Setup of a conf.js file
 exports.config = {
   seleniumAddress: 'http://localhost:4444/wd/hub',
-
   capabilities: {
     'browserName': 'chrome'
   },
@@ -39,10 +38,8 @@ exports.config = {
    it('should find an element by text input model', function() {
      var username = element(by.model('username'));
      var name = element(by.binding('username'));
-   
      username.clear();
      expect(name.getText()).toEqual('');
-   
      username.sendKeys('Jane Doe');
      expect(name.getText()).toEqual('Jane Doe');
    });
@@ -67,10 +64,12 @@ describe('angularjs homepage', function() {
 
  How to Run the Script
 
-first, open the terminal and start the webdriver server: 
-webdriver-manager start
-After that, you can run Protractor in another terminal by typing:
+you can run Protractor in terminal by typing:
 protractor test/e2e/config.js // this is the relative path to your config.js file
+or
+open the terminal and start the webdriver server: 
+webdriver-manager start and then type protractor config.js
+
 Searching for elements on the page
 
 Usage of locators
