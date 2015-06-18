@@ -20,6 +20,7 @@ Install
 3.webdriver-manager update
 
 Sample Setup of a conf.js file
+
 exports.config = {
   seleniumAddress: 'http://localhost:4444/wd/hub',
   capabilities: {
@@ -34,6 +35,7 @@ exports.config = {
 };
 
  Write your tests using Jasmine and WebdriverJS
+
  describe('by model', function() {
    it('should find an element by text input model', function() {
      var username = element(by.model('username'));
