@@ -18,6 +18,7 @@ Install
 1. Download Node.JS (https://nodejs.org/download/ - 64 bit for windows)
 
 2.npm install -g protractor
+
 3.webdriver-manager update
 
 Sample Setup of a conf.js file
@@ -51,7 +52,9 @@ exports.config = {
 Protractor global variables
 
 •browser: browser.get()
+
 •element and by: element(by.model('yourName'))
+
 •protractor: protractor.Key
 
 Basic example
