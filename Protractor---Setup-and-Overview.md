@@ -16,6 +16,7 @@ Reference: Testing AngularJS apps with Protractor (http://angular.github.io/prot
 
 Install
 1. Download Node.JS (https://nodejs.org/download/ - 64 bit for windows)
+
 2.npm install -g protractor
 3.webdriver-manager update
 
@@ -48,6 +49,7 @@ exports.config = {
 });
 
 Protractor global variables
+
 •browser: browser.get()
 •element and by: element(by.model('yourName'))
 •protractor: protractor.Key
